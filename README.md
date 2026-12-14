@@ -51,6 +51,7 @@ Download the workbook: [Olist_Dashboard.twbx](Olist_Dashboard.twbx) (opens in th
 | `Dashboard.png` | Image of the Tableau dashboard |
 | `Olist_Dashboard.twbx` | Tableau workbook (includes the data) |
 | `olist_cover.png` | Headline chart: review score by days late |
+| `Olist Customer Retention Delivery Analysis.ipynb` | Full notebook: SQL cleaning, analysis, model and Tableau export |
 
 ## Tools
 SQL (SQLite) · Python (pandas, matplotlib, seaborn, scikit-learn) · Tableau · Kaggle Notebooks
